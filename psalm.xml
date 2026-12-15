@@ -24,6 +24,13 @@
                 <directory name="src" />
             </errorLevel>
         </ClassMustBeFinal>
+        <MissingClassConstType>
+            <errorLevel type="suppress">
+                <file name="src/Listener/ConfigListener.php" />
+                <file name="src/ModuleEvent.php" />
+                <file name="src/ModuleManager.php" />
+            </errorLevel>
+        </MissingClassConstType>
     </issueHandlers>
 
     <plugins>
